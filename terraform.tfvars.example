@@ -14,7 +14,7 @@ app_instance_type        = "t3.micro"
 root_volume_size_gb      = 20
 
 # Replace this with your app repo containing a 'package.json' and a 'build' script
-repo_url    = "https://github.com/facebook/create-react-app"
+repo_url    = "https://github.com/Gaurav1517/portfolio-react-app.git"
 repo_branch = "main"
 
 # Optional domain; otherwise Nginx will listen for any host ('_')
