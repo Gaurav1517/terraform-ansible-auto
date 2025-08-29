@@ -138,7 +138,7 @@ aws dynamodb create-table \
 ![s3-backend](/snap/s3-backend.png)
 ---
 
-### NOTE: ⚠️ Make sure update variables.tf or provider before running.
+### NOTE: ⚠️ Make sure update variables.tf, terraform.tfvars, and  provider.tf before running.
 
 ##  Quick Start
 
