@@ -1,0 +1,9 @@
+# A copy of this playbook is also rendered/uploaded by Terraform during apply.
+---
+- name: Install Docker CE
+  hosts: app
+  become: yes
+  tasks:
+    - name: Update apt cache
+      apt:
+        update_cache: yes

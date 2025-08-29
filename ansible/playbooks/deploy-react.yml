@@ -1,0 +1,9 @@
+# A copy of this playbook is also rendered/uploaded by Terraform during apply.
+---
+- name: Install Node, Nginx, clone repo, build and serve React
+  hosts: app
+  become: yes
+  tasks:
+    - name: Placeholder
+      debug:
+        msg: "Terraform will upload the real playbook during apply."
